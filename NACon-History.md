@@ -1,7 +1,7 @@
 
 ### Zero
 
-2016.03.18 - 2016.03.20
+2016.03.18 - 2016.03.20 <br />
 JW Marriot Buckhead (Atlanta, GA, USA)
 
 * Newby - Star Wars Edge of the Empire
@@ -14,7 +14,7 @@ JW Marriot Buckhead (Atlanta, GA, USA)
 
 ### One
 
-2017.02.23 - 2017.02.26
+2017.02.23 - 2017.02.26<br />
 JW Marriot Buckhead (Atlanta, GA, USA)
 
 * Noland - D&D 2nd Edition - Ironhold
@@ -24,7 +24,7 @@ JW Marriot Buckhead (Atlanta, GA, USA)
 
 ### Two
 
-2018.03.22 - 2018.03.25
+2018.03.22 - 2018.03.25<br />
 AirBnB @ 227 6th Ave North, St. Petersburg, FL 33701, USA
 
 * Showalter - Blades in the Dark
@@ -36,7 +36,7 @@ AirBnB @ 227 6th Ave North, St. Petersburg, FL 33701, USA
 
 ### Three
 
-2019.02.21 - 2019.02.24
+2019.02.21 - 2019.02.24<br />
 Tyler's Home in Alexandria, VA
 
 * Tyler - Masks
@@ -51,7 +51,7 @@ Tyler's Home in Alexandria, VA
 
 ### Four
 
-2021.09.23 - 2021.09.26
+2021.09.23 - 2021.09.26<br />
 AirB&B @ 207 South Meridian Street Unit 2C, Indianapolis, IN 46225, USA
 
 * Showalter - Swords of the Serpentine
