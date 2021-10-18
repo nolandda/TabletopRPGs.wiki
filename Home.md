@@ -6,4 +6,4 @@
 
 ## NACon 
 
-* [NACon History][nacon-history]
+* [NACon History](nacon-history)
