@@ -1,5 +1,3 @@
-# RPG Wiki
-
 ## General Notes & Links
 
 ## Campaign Notes
